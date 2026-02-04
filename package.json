@@ -1,0 +1,16 @@
+{
+  "name": "spt-fika-pmc-scav-coop",
+  "version": "1.0.0",
+  "description": "SPT Fika Mod for PMC/SCAV Co-op Gameplay",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --watch"
+  },
+  "keywords": ["spt", "tarkov", "fika", "mod", "coop", "pmc", "scav"],
+  "author": "SPT Mods Community",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "spt-fika-mod-pmc-scav",
+  "version": "1.0.0",
+  "sptVersion": "3.11.4",
+  "description": "Мод для SPT Tarkov с Projekt Fika - PMC/SCAV кооператив",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node build/build.js",
+    "dev": "node build/build.js --watch"
+  },
+  "keywords": ["spt", "tarkov", "fika", "mod", "pmc", "scav"],
+  "author": "spt-mods",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0"
+  }
+}

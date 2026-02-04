@@ -1,0 +1,38 @@
+{
+  "modName": "SPT Fika Mod PMC/SCAV",
+  "version": "1.0.0",
+  "sptVersion": "3.11.4",
+  "author": "spt-mods",
+  "description": "Кооперативный режим с PMC и Scav персонажами для Projekt Fika",
+  "dependencies": {
+    "spt": "^3.11.0",
+    "fika": "^2.0.0"
+  },
+  "features": {
+    "pmcCoop": true,
+    "scavCoop": true,
+    "characterSwitching": true,
+    "sharedInventory": false,
+    "jointRaid": true,
+    "lateScavJoin": true
+  },
+  "settings": {
+    "maxPlayers": 2,
+    "characterSelection": ["pmc", "scav"],
+    "spawnProtection": true,
+    "friendlyFire": false,
+    "jointRaid": {
+      "enabled": true,
+      "pmcScavTeam": true,
+      "sharedQuests": true,
+      "sharedLoot": false,
+      "allowScavJoinPmc": true
+    },
+    "lateScavJoin": {
+      "enabled": true,
+      "joinDelay": 300,
+      "spawnPoint": "random",
+      "scavTimerMultiplier": 0.5
+    }
+  }
+}
